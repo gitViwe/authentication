@@ -1,0 +1,14 @@
+# Prepared Dependabot configuration for the repos that consume Distro packages
+# (authentication, blazor). Copy it to .github/dependabot.yml in each repo and
+# merge it yourself: see docs/runbooks/03-enable-dependabot-in-a-repo.md and
+# docs/decisions/0003-dependabot-for-version-updates.md.
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directory: "/src"              # the .sln and .csproj files live here in both repos
+    schedule:
+      interval: "weekly"
+    groups:
+      gitviwe-shared:              # one pull request for the whole Distro package family
+        patterns:
+          - "gitViwe.Shared*"
