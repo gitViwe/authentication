@@ -12,3 +12,8 @@ updates:
       gitviwe-shared:              # one pull request for the whole Distro package family
         patterns:
           - "gitViwe.Shared*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"                    # keeps the actions used in .github/workflows current
+    schedule:
+      interval: "weekly"
