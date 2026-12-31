@@ -1,0 +1,3 @@
+# Requests the owner as reviewer on every pull request, including Dependabot's.
+# Copy to .github/CODEOWNERS in each repo: see docs/runbooks/04-make-the-owner-the-reviewer.md
+* @gitViwe
